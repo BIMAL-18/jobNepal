@@ -1,0 +1,287 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Sequence" id="seq1">
+    <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1010" pageHeight="990" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="2" value="Job Application and Status Update Process" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="250" y="0" width="500" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- TOP HEADERS -->
+        <mxCell id="3" value="Job Seeker" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="45" y="20" width="30" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Employer" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="155" y="20" width="30" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Job Details Page" style="html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;shape=mxgraph.uml2.boundaryUML2;" vertex="1" parent="1">
+          <mxGeometry x="305" y="25" width="70" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Employer Dashboard" style="html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;shape=mxgraph.uml2.boundaryUML2;" vertex="1" parent="1">
+          <mxGeometry x="445" y="25" width="70" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Application Controller" style="html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;shape=mxgraph.uml2.controlUML2;" vertex="1" parent="1">
+          <mxGeometry x="605" y="25" width="70" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Employer Controller" style="html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;shape=mxgraph.uml2.controlUML2;" vertex="1" parent="1">
+          <mxGeometry x="745" y="25" width="70" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Database" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="905" y="20" width="70" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- BOTTOM HEADERS (mirrored) -->
+        <mxCell id="10" value="Job Seeker" style="shape=umlActor;verticalLabelPosition=top;verticalAlign=bottom;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="45" y="900" width="30" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Employer" style="shape=umlActor;verticalLabelPosition=top;verticalAlign=bottom;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="155" y="900" width="30" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Job Details Page" style="html=1;verticalLabelPosition=top;labelBackgroundColor=#ffffff;verticalAlign=bottom;shape=mxgraph.uml2.boundaryUML2;" vertex="1" parent="1">
+          <mxGeometry x="305" y="900" width="70" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="Employer Dashboard" style="html=1;verticalLabelPosition=top;labelBackgroundColor=#ffffff;verticalAlign=bottom;shape=mxgraph.uml2.boundaryUML2;" vertex="1" parent="1">
+          <mxGeometry x="445" y="900" width="70" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="Application Controller" style="html=1;verticalLabelPosition=top;labelBackgroundColor=#ffffff;verticalAlign=bottom;shape=mxgraph.uml2.controlUML2;" vertex="1" parent="1">
+          <mxGeometry x="605" y="900" width="70" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="Employer Controller" style="html=1;verticalLabelPosition=top;labelBackgroundColor=#ffffff;verticalAlign=bottom;shape=mxgraph.uml2.controlUML2;" vertex="1" parent="1">
+          <mxGeometry x="745" y="900" width="70" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="Database" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="905" y="895" width="70" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- LIFELINES -->
+        <mxCell id="17" style="endArrow=none;dashed=1;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="95" as="sourcePoint" />
+            <mxPoint x="60" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" style="endArrow=none;dashed=1;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="95" as="sourcePoint" />
+            <mxPoint x="170" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" style="endArrow=none;dashed=1;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="95" as="sourcePoint" />
+            <mxPoint x="340" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="20" style="endArrow=none;dashed=1;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="95" as="sourcePoint" />
+            <mxPoint x="480" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" style="endArrow=none;dashed=1;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="95" as="sourcePoint" />
+            <mxPoint x="640" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="22" style="endArrow=none;dashed=1;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="95" as="sourcePoint" />
+            <mxPoint x="780" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" style="endArrow=none;dashed=1;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="940" y="95" as="sourcePoint" />
+            <mxPoint x="940" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- DIVIDER 1: Apply for Job -->
+        <mxCell id="24" style="endArrow=none;html=1;strokeColor=#000000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="110" as="sourcePoint" />
+            <mxPoint x="985" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="25" value="Apply for Job" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="440" y="98" width="170" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- DIVIDER 2: Update Application Status -->
+        <mxCell id="26" style="endArrow=none;html=1;strokeColor=#000000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="478" as="sourcePoint" />
+            <mxPoint x="985" y="478" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27" value="Update Application Status" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="400" y="466" width="230" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- ACTIVATION BARS -->
+        <mxCell id="28" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="335" y="145" width="10" height="299" as="geometry" />
+        </mxCell>
+        <mxCell id="29" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="635" y="247" width="10" height="163" as="geometry" />
+        </mxCell>
+        <mxCell id="30" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="935" y="281" width="10" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="31" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="935" y="342" width="10" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="32" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="475" y="513" width="10" height="326" as="geometry" />
+        </mxCell>
+        <mxCell id="33" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="775" y="547" width="10" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="34" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="775" y="710" width="10" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="35" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="935" y="581" width="10" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="36" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="935" y="744" width="10" height="27" as="geometry" />
+        </mxCell>
+
+        <!-- MESSAGES: Apply for Job -->
+        <mxCell id="37" value="Click &quot;Apply Now&quot;" style="html=1;endArrow=block;endFill=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="145" as="sourcePoint" />
+            <mxPoint x="335" y="145" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="38" value="Prompt for Cover Letter &amp; Resume Confirmation" style="html=1;endArrow=open;endFill=0;dashed=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="335" y="179" as="sourcePoint" />
+            <mxPoint x="60" y="179" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="39" value="Submit Cover Letter &amp; Confirm" style="html=1;endArrow=block;endFill=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="213" as="sourcePoint" />
+            <mxPoint x="335" y="213" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="40" value="submitApplication(seekerId, jobId, coverLetter)" style="html=1;endArrow=block;endFill=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="345" y="247" as="sourcePoint" />
+            <mxPoint x="635" y="247" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="41" value="Check if already applied" style="html=1;endArrow=block;endFill=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="645" y="281" as="sourcePoint" />
+            <mxPoint x="935" y="281" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42" value="No existing application" style="html=1;endArrow=open;endFill=0;dashed=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="935" y="308" as="sourcePoint" />
+            <mxPoint x="645" y="308" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="43" value="saveApplication(seekerId, jobId, coverLetter, status=&quot;Pending&quot;)" style="html=1;endArrow=block;endFill=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="645" y="342" as="sourcePoint" />
+            <mxPoint x="935" y="342" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="44" value="Confirmation (Application ID)" style="html=1;endArrow=open;endFill=0;dashed=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="935" y="376" as="sourcePoint" />
+            <mxPoint x="645" y="376" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="45" value="Application Success Response" style="html=1;endArrow=open;endFill=0;dashed=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="635" y="410" as="sourcePoint" />
+            <mxPoint x="345" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="46" value="Display &quot;Application Submitted Successfully!&quot;" style="html=1;endArrow=open;endFill=0;dashed=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="335" y="444" as="sourcePoint" />
+            <mxPoint x="60" y="444" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- MESSAGES: Update Application Status -->
+        <mxCell id="47" value="View Applications for Job" style="html=1;endArrow=block;endFill=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="513" as="sourcePoint" />
+            <mxPoint x="475" y="513" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="48" value="getApplications(jobId)" style="html=1;endArrow=block;endFill=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="485" y="547" as="sourcePoint" />
+            <mxPoint x="775" y="547" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="49" value="Fetch applications &amp; seeker profiles" style="html=1;endArrow=block;endFill=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="785" y="581" as="sourcePoint" />
+            <mxPoint x="935" y="581" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="50" value="Return Data List" style="html=1;endArrow=open;endFill=0;dashed=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="935" y="608" as="sourcePoint" />
+            <mxPoint x="785" y="608" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="51" value="Render Applications List" style="html=1;endArrow=open;endFill=0;dashed=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="775" y="642" as="sourcePoint" />
+            <mxPoint x="485" y="642" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52" value="Select Candidate &amp; Change Status" style="html=1;endArrow=block;endFill=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="676" as="sourcePoint" />
+            <mxPoint x="475" y="676" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="53" value="updateApplicantStatus(applicationId, newStatus)" style="html=1;endArrow=block;endFill=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="485" y="710" as="sourcePoint" />
+            <mxPoint x="775" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="54" value="updateStatusInDB(applicationId, &quot;Shortlisted&quot;)" style="html=1;endArrow=block;endFill=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="785" y="744" as="sourcePoint" />
+            <mxPoint x="935" y="744" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="55" value="Success Confirmation" style="html=1;endArrow=open;endFill=0;dashed=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="935" y="771" as="sourcePoint" />
+            <mxPoint x="785" y="771" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="56" value="Status Updated Successfully" style="html=1;endArrow=open;endFill=0;dashed=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="775" y="805" as="sourcePoint" />
+            <mxPoint x="485" y="805" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="57" value="Display Updated Status" style="html=1;endArrow=open;endFill=0;dashed=1;fontSize=11;align=center;verticalAlign=bottom;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="475" y="839" as="sourcePoint" />
+            <mxPoint x="170" y="839" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

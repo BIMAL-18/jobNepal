@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Electron" modified="2026-06-22T22:10:00.000Z" agent="Gemini" version="21.0.0" type="device">
+  <diagram id="page1" name="Deployment Diagram">
+    <mxGraphModel dx="1000" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d_seeker" value="&lt;b&gt;Job seeker device&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;align=center;verticalAlign=top;spacingTop=10;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="260" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="b_seeker" value="Browser" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="70" y="110" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="d_employer" value="&lt;b&gt;Employer device&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;align=center;verticalAlign=top;spacingTop=10;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="340" y="40" width="260" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="b_employer" value="Browser" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="370" y="110" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="d_admin" value="&lt;b&gt;Admin device&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;align=center;verticalAlign=top;spacingTop=10;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="640" y="40" width="260" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="b_admin" value="Browser" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="670" y="110" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="s_apache" value="&lt;b&gt;Apache web server (XAMPP)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;align=left;verticalAlign=top;spacingTop=12;spacingLeft=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="290" width="860" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="a_portal" value="&lt;b&gt;Online Job Portal Application&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;align=left;verticalAlign=top;spacingTop=12;spacingLeft=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="84" y="360" width="772" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="m_seeker" value="Job seeker" style="rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="114" y="470" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="m_employer" value="Employer" style="rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="470" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="m_admin" value="Admin" style="rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="606" y="470" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="s_db" value="&lt;b&gt;MySQL database&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;align=center;verticalAlign=top;spacingTop=10;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="322" y="740" width="296" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="db_instance" value="jobportal" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="355" y="820" width="230" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="HTTPS" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.15;entryY=0;" edge="1" parent="1" source="d_seeker" target="s_apache">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="HTTPS" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="d_employer" target="s_apache">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="HTTPS" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.85;entryY=0;" edge="1" parent="1" source="d_admin" target="s_apache">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="SQL queries" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="s_apache" target="s_db">
+          <mxGeometry as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

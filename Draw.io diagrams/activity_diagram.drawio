@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2024-01-01T00:00:00.000Z" agent="Claude" version="21.0.0" type="device">
+  <diagram name="Activity Diagram" id="activity-diagram-1">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Swimlane Container -->
+        <mxCell id="swimlane" value="" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1169" height="827" as="geometry" />
+        </mxCell>
+
+        <!-- Header Row -->
+        <mxCell id="header_row" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;top=0;left=0;right=0;bottom=1;" vertex="1" parent="swimlane">
+          <mxGeometry y="0" width="1169" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="header_employer" value="Employer" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=13;overflow=hidden;" vertex="1" parent="header_row">
+          <mxGeometry width="390" height="30" as="geometry"><mxRectangle width="390" height="30" as="alternateBounds" /></mxGeometry>
+        </mxCell>
+        <mxCell id="header_admin" value="Admin" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=13;overflow=hidden;" vertex="1" parent="header_row">
+          <mxGeometry x="390" width="390" height="30" as="geometry"><mxRectangle width="390" height="30" as="alternateBounds" /></mxGeometry>
+        </mxCell>
+        <mxCell id="header_jobseeker" value="Job Seeker" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=13;overflow=hidden;" vertex="1" parent="header_row">
+          <mxGeometry x="780" width="389" height="30" as="geometry"><mxRectangle width="389" height="30" as="alternateBounds" /></mxGeometry>
+        </mxCell>
+
+        <!-- ===== EMPLOYER LANE ===== -->
+
+        <!-- Start node (filled circle) -->
+        <mxCell id="start1" value="" style="ellipse;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="175" y="50" width="20" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Log into Employer Account -->
+        <mxCell id="e1" value="Log into Employer Account" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="100" y="90" width="200" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Fill out Job Details -->
+        <mxCell id="e2" value="Fill out Job Details (Title, Description, Category)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="100" y="155" width="200" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Submit Job Post -->
+        <mxCell id="e3" value="Submit Job Post" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="110" y="230" width="180" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Receive Notification of Application -->
+        <mxCell id="e4" value="Receive Notification of Application" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="85" y="490" width="220" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- View Candidate Profile & Application -->
+        <mxCell id="e5" value="View Candidate Profile &amp; Application" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="85" y="550" width="220" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Decision: Does candidate match requirements? -->
+        <mxCell id="e6" value="Does candidate match requirements?" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="90" y="605" width="210" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Update status to Shortlisted -->
+        <mxCell id="e7" value="Update status to &quot;Shortlisted&quot;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="20" y="685" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Update status to Rejected -->
+        <mxCell id="e8" value="Update status to &quot;Rejected&quot;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="200" y="685" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Proceed with Interview Process -->
+        <mxCell id="e9" value="Proceed with Interview Process" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="20" y="755" width="180" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Decision diamond: Toggle Job Status -->
+        <mxCell id="e10" value="Toggle Job Status to &quot;Closed&quot; (If filled)" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="55" y="815" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- End node employer -->
+        <mxCell id="end1" value="" style="ellipse;fillColor=#000000;strokeColor=#000000;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="152" y="893" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="end1_ring" value="" style="ellipse;fillColor=none;strokeColor=#000000;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="146" y="887" width="38" height="38" as="geometry" />
+        </mxCell>
+
+        <!-- ===== ADMIN LANE ===== -->
+
+        <!-- Review New Job Submission -->
+        <mxCell id="a1" value="Review New Job Submission" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="490" y="190" width="200" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Decision: Does post comply with guidelines? -->
+        <mxCell id="a2" value="Does post comply with guidelines?" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="490" y="258" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Reject & Delete Post -->
+        <mxCell id="a3" value="Reject &amp; Delete Post" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="415" y="335" width="150" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- End node admin (after reject) -->
+        <mxCell id="end2" value="" style="ellipse;fillColor=#000000;strokeColor=#000000;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="477" y="393" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="end2_ring" value="" style="ellipse;fillColor=none;strokeColor=#000000;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="471" y="387" width="38" height="38" as="geometry" />
+        </mxCell>
+
+        <!-- Approve & Set Status to Active -->
+        <mxCell id="a4" value="Approve &amp; Set Status to &quot;Active&quot;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="590" y="335" width="200" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ===== JOB SEEKER LANE ===== -->
+
+        <!-- Browse/Search Active Jobs -->
+        <mxCell id="j1" value="Browse/Search Active Jobs" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="870" y="395" width="200" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Select Job Post -->
+        <mxCell id="j2" value="Select Job Post" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="900" y="455" width="150" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Decision: Interested in position? -->
+        <mxCell id="j3" value="Interested in position?" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="885" y="510" width="180" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Bookmark/Save Job for later -->
+        <mxCell id="j4" value="Bookmark/Save Job for later" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="780" y="590" width="180" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- End node jobseeker (after bookmark) -->
+        <mxCell id="end3" value="" style="ellipse;fillColor=#000000;strokeColor=#000000;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="857" y="648" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="end3_ring" value="" style="ellipse;fillColor=none;strokeColor=#000000;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="851" y="642" width="38" height="38" as="geometry" />
+        </mxCell>
+
+        <!-- Write/Attach Cover Letter -->
+        <mxCell id="j5" value="Write/Attach Cover Letter" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="990" y="590" width="160" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Submit Application -->
+        <mxCell id="j6" value="Submit Application" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="650" width="140" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ===== VERTICAL LANE DIVIDERS ===== -->
+        <mxCell id="div1" value="" style="line;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="390" y="30" width="0" height="940" as="geometry" />
+        </mxCell>
+        <mxCell id="div2" value="" style="line;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="780" y="30" width="0" height="940" as="geometry" />
+        </mxCell>
+
+        <!-- ===== EDGES / ARROWS ===== -->
+
+        <!-- Start -> Log into Employer Account -->
+        <mxCell id="arr1" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="start1" target="e1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Log in -> Fill out Job Details -->
+        <mxCell id="arr2" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="e1" target="e2" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Fill out -> Submit -->
+        <mxCell id="arr3" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="e2" target="e3" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Submit Job Post -> Review New Job Submission -->
+        <mxCell id="arr4" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="e3" target="a1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Review -> Decision -->
+        <mxCell id="arr5" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a1" target="a2" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Decision No -> Reject -->
+        <mxCell id="arr6" value="No" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a2" target="a3" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Decision Yes -> Approve -->
+        <mxCell id="arr7" value="Yes" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a2" target="a4" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Reject -> End2 -->
+        <mxCell id="arr8" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a3" target="end2" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Approve -> Browse/Search Active Jobs -->
+        <mxCell id="arr9" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="a4" target="j1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Browse -> Select Job Post -->
+        <mxCell id="arr10" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="j1" target="j2" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Select -> Decision Interested? -->
+        <mxCell id="arr11" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="j2" target="j3" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Interested No -> Bookmark -->
+        <mxCell id="arr12" value="No" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="j3" target="j4" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Interested Yes -> Write Cover Letter -->
+        <mxCell id="arr13" value="Yes" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="j3" target="j5" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Bookmark -> End3 -->
+        <mxCell id="arr14" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="j4" target="end3" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Cover Letter -> Submit Application -->
+        <mxCell id="arr15" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="j5" target="j6" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Submit Application -> Receive Notification -->
+        <mxCell id="arr16" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="j6" target="e4" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1075" y="710" />
+              <mxPoint x="195" y="710" />
+              <mxPoint x="195" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Receive Notification -> View Candidate -->
+        <mxCell id="arr17" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="e4" target="e5" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- View Candidate -> Decision match? -->
+        <mxCell id="arr18" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="e5" target="e6" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Decision Yes -> Shortlisted -->
+        <mxCell id="arr19" value="Yes" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="e6" target="e7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Decision No -> Rejected -->
+        <mxCell id="arr20" value="No" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="e6" target="e8" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Shortlisted -> Proceed with Interview -->
+        <mxCell id="arr21" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="e7" target="e9" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Interview -> Toggle Job Status -->
+        <mxCell id="arr22" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="e9" target="e10" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Toggle Job Status -> End1 -->
+        <mxCell id="arr23" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="e10" target="end1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Header box outline -->
+        <mxCell id="header_box" value="" style="rectangle;fillColor=none;strokeColor=#000000;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="0" y="30" width="1169" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_employer" value="Employer" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="0" y="30" width="390" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_admin" value="Admin" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="390" y="30" width="390" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_jobseeker" value="Job Seeker" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="780" y="30" width="389" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Outer border -->
+        <mxCell id="outer_border" value="" style="rectangle;fillColor=none;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="0" y="30" width="1169" height="940" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
